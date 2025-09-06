@@ -1,0 +1,56 @@
+body {
+    font-family: "Courier New", Courier, monospace;
+    padding: 50px;
+    background-color: rgb(224, 190, 190);
+}
+
+.blog-post-card {
+    background-color: white;
+    width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    border: solid cream;
+    border-radius: 3px;
+    text-align: center;
+}
+
+h2 {
+    text-align: center;
+    margin: 20px;
+    padding: 5px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.post-content {
+    padding: 20px;
+}
+
+.read-more:hover {
+    background-color: blue;
+}
+
+.read-more {
+    color: white;
+    background-color: black;
+    margin: 20px;
+    display: inline-block;
+    border-radius: 3px;
+    padding: 5px;
+}
+
+.post-img {
+    border-bottom: 2px solid;
+}
+
+.post-title {
+    margin: 20px;
+    color: red
+}
+
+.post-excerpt {
+    margin: 20px;
+    color: rgb(8, 8, 8);
+}
